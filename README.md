@@ -5,7 +5,7 @@ Official experimental code, derived market series, 32-prompt bilingual event eva
 > **Life Wealth Simulator: Variations on Personal Lifecycle Financial Planning**  
 > Daliang Hong, Meiqi Li, Xiangchao Fan, Yanyan Lyu, and Zitang Gou (Fudan University)
 
-- **Interactive Desktop/Browser Demo**: [ccclemenfff/lifewealth-simulator](https://github.com/ccclemenfff/lifewealth-simulator) (Windows offline trial app)
+- **Interactive Application**: [ccclemenfff/lifewealth-simulator](https://github.com/ccclemenfff/lifewealth-simulator) (offline Windows desktop application for end-user exploration)
 - **Paper Experiments & Reproducibility (this repository)**: [ZitangGou/lifewealth-simulator-experiments](https://github.com/ZitangGou/lifewealth-simulator-experiments)
 
 ## Repository Structure

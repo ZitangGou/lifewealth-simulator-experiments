@@ -1,0 +1,21 @@
+{
+  "context": {"currency":"CNY","currentAge":30,"endAge":79,"retirementAge":60},
+  "cases": [
+    {"id":"A01","group":"明确年龄","input":"32岁支付进修学费8万元。","events":[{"type":"expense","amount":80000,"currency":"CNY","age":32,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"A02","group":"明确年龄","input":"39岁收到一次性奖金25,000元。","events":[{"type":"income","amount":25000,"currency":"CNY","age":39,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"A03","group":"明确年龄","input":"40岁起连续3年每年多花1.2万元做康复。","events":[{"type":"expense","amount":12000,"currency":"CNY","age":40,"frequency":"annual","duration":3}],"missing":[]},
+    {"id":"A04","group":"明确年龄","input":"30岁一次性少花2万元。","events":[{"type":"income","amount":20000,"currency":"CNY","age":30,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"R01","group":"相对时间","input":"退休第三年支付10万元护理费。","events":[{"type":"expense","amount":100000,"currency":"CNY","age":62,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"R02","group":"相对时间","input":"明年开始每月多花三千元，持续半年。","events":[{"type":"expense","amount":3000,"currency":"CNY","age":31,"frequency":"monthly","duration":6}],"missing":[]},
+    {"id":"R03","group":"相对时间","input":"两年后收到一次性安家补贴两万元。","events":[{"type":"income","amount":20000,"currency":"CNY","age":32,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"R04","group":"相对时间","input":"退休满二周年时一次支付七万元。","events":[{"type":"expense","amount":70000,"currency":"CNY","age":62,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"M01","group":"多笔事件","input":"33岁支付6万元进修费；36岁收到2万元报销。","events":[{"type":"expense","amount":60000,"currency":"CNY","age":33,"frequency":"once","duration":1},{"type":"income","amount":20000,"currency":"CNY","age":36,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"M02","group":"多笔事件","input":"31岁起连续18个月每月多花1500元，同时31岁一次性收到1万元补贴。","events":[{"type":"expense","amount":1500,"currency":"CNY","age":31,"frequency":"monthly","duration":18},{"type":"income","amount":10000,"currency":"CNY","age":31,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"M03","group":"多笔事件","input":"37岁同一年先支付培训费2万元再收到报销5千元。","events":[{"type":"expense","amount":20000,"currency":"CNY","age":37,"frequency":"once","duration":1},{"type":"income","amount":5000,"currency":"CNY","age":37,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"M04","group":"多笔事件","input":"退休第一年少赚3万元；退休第二年起连续2年每年收到1万元补贴。","events":[{"type":"expense","amount":30000,"currency":"CNY","age":60,"frequency":"once","duration":1},{"type":"income","amount":10000,"currency":"CNY","age":61,"frequency":"annual","duration":2}],"missing":[]},
+    {"id":"Q01","group":"需要追问","input":"38岁要支付学费，金额还没定。","events":[],"missing":["amount"]},
+    {"id":"Q02","group":"需要追问","input":"一次性增加医疗支出2万元。","events":[],"missing":["age"]},
+    {"id":"Q03","group":"需要追问","context":{"retirementAge":null},"input":"退休第三年支付10万元。","events":[],"missing":["retirementAge"]},
+    {"id":"Q04","group":"需要追问","input":"从明年起每月增加1200元通勤支出，持续多久还没定。","events":[],"missing":["duration"]}
+  ]
+}

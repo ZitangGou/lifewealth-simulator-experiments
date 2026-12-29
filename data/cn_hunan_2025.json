@@ -1,0 +1,11 @@
+{
+  "id": "CN-Hunan2025-v1",
+  "price_year": 2025,
+  "employment_source": "https://tjj.hunan.gov.cn/hntj/tjgz/tjyw/sjyw/202601/t20260126_33900942.html",
+  "hospital_source": "https://ybj.hunan.gov.cn/ybj/first113541/first113725/first2113728/202604/t20260415_33955514.html",
+  "urban_unemployment_stock": 0.053,
+  "hospital": {
+    "employee": {"enrolled_10k": 1067.77, "admissions_10k": 328.25, "billed_100m": 291.37, "fund_paid_100m": 213.78},
+    "resident": {"enrolled_10k": 5131.85, "admissions_10k": 1174.01, "billed_100m": 752.88, "fund_paid_100m": 447.04}
+  }
+}

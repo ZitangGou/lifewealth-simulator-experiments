@@ -1,0 +1,1920 @@
+{
+  "model": "gpt-5.6-luna",
+  "modelSettings": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 512
+  },
+  "cases": [
+    {
+      "id": "S01",
+      "group": "中文口语",
+      "input": "35岁换车花18万元，同时旧车卖了3万元。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 180000,
+            "currency": "CNY",
+            "age": 35,
+            "frequency": "once",
+            "duration": 1
+          },
+          {
+            "name": "",
+            "type": "income",
+            "amount": 30000,
+            "currency": "CNY",
+            "age": 35,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 35,
+          "amount": 140000
+        },
+        "required": 150000
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "35岁换车花18万元",
+              "type": "expense",
+              "amount": 180000,
+              "currency": "CNY",
+              "age": 35,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": [
+            "direction",
+            "age"
+          ]
+        },
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 1
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"换车\",\"type\":\"expense\",\"amount\":180000,\"currency\":\"CNY\",\"age\":35,\"frequency\":\"once\",\"duration\":1},{\"name\":\"出售旧车\",\"type\":\"income\",\"amount\":30000,\"currency\":\"CNY\",\"age\":35,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "换车",
+              "type": "expense",
+              "amount": 180000,
+              "currency": "CNY",
+              "age": 35,
+              "frequency": "once",
+              "duration": 1
+            },
+            {
+              "name": "出售旧车",
+              "type": "income",
+              "amount": 30000,
+              "currency": "CNY",
+              "age": 35,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 35,
+            "amount": 140000
+          },
+          "required": 150000
+        }
+      },
+      "hybrid": {
+        "draft": {
+          "events": [
+            {
+              "name": "换车",
+              "type": "expense",
+              "amount": 180000,
+              "currency": "CNY",
+              "age": 35,
+              "frequency": "once",
+              "duration": 1
+            },
+            {
+              "name": "出售旧车",
+              "type": "income",
+              "amount": 30000,
+              "currency": "CNY",
+              "age": 35,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "fallbackUsed": false,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 35,
+            "amount": 140000
+          },
+          "required": 150000
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "group": "中文口语",
+      "input": "明年起连续两年每月少还1500元贷款。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "income",
+            "amount": 1500,
+            "currency": "CNY",
+            "age": 31,
+            "frequency": "monthly",
+            "duration": 24
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": null,
+        "required": 0
+      },
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "direction"
+          ]
+        },
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 1
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"贷款还款减少\",\"type\":\"income\",\"amount\":1500,\"currency\":\"CNY\",\"age\":31,\"frequency\":\"monthly\",\"duration\":24}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "贷款还款减少",
+              "type": "income",
+              "amount": 1500,
+              "currency": "CNY",
+              "age": 31,
+              "frequency": "monthly",
+              "duration": 24
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      },
+      "hybrid": {
+        "draft": {
+          "events": [
+            {
+              "name": "贷款还款减少",
+              "type": "income",
+              "amount": 1500,
+              "currency": "CNY",
+              "age": 31,
+              "frequency": "monthly",
+              "duration": 24
+            }
+          ],
+          "missing": []
+        },
+        "fallbackUsed": false,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "group": "中文口语",
+      "input": "后年一次性多拿一笔5万元年终奖。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "income",
+            "amount": 50000,
+            "currency": "CNY",
+            "age": 32,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": null,
+        "required": 0
+      },
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "direction"
+          ]
+        },
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 1
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"年终奖\",\"type\":\"income\",\"amount\":50000,\"currency\":\"CNY\",\"age\":32,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "年终奖",
+              "type": "income",
+              "amount": 50000,
+              "currency": "CNY",
+              "age": 32,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      },
+      "hybrid": {
+        "draft": {
+          "events": [
+            {
+              "name": "年终奖",
+              "type": "income",
+              "amount": 50000,
+              "currency": "CNY",
+              "age": 32,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "fallbackUsed": false,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "group": "中文口语",
+      "input": "退休第五年一次性支出8万元旅游。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 80000,
+            "currency": "CNY",
+            "age": 64,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 64,
+          "amount": 70000
+        },
+        "required": 80000
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "退休第五年一次性支出8万元旅游",
+              "type": "expense",
+              "amount": 80000,
+              "currency": "CNY",
+              "age": 64,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 64,
+            "amount": 70000
+          },
+          "required": 80000
+        }
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"旅游\",\"type\":\"expense\",\"amount\":80000,\"currency\":\"CNY\",\"age\":64,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "旅游",
+              "type": "expense",
+              "amount": 80000,
+              "currency": "CNY",
+              "age": 64,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 64,
+            "amount": 70000
+          },
+          "required": 80000
+        }
+      },
+      "hybrid": {
+        "draft": {
+          "events": [
+            {
+              "name": "旅游",
+              "type": "expense",
+              "amount": 80000,
+              "currency": "CNY",
+              "age": 64,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "fallbackUsed": false,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 64,
+            "amount": 70000
+          },
+          "required": 80000
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "group": "中文边界",
+      "input": "今年起每年收到2万美元顾问费，持续3年。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [],
+        "missing": [
+          "currency"
+        ]
+      },
+      "ledger": null,
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "currency"
+          ]
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"顾问费\",\"type\":\"income\",\"amount\":20000,\"currency\":\"USD\",\"age\":30,\"frequency\":\"annual\",\"duration\":3}],\"missing\":[\"currency\"]}",
+        "draft": null,
+        "error": "Invalid amount, currency, age or recurrence in event draft",
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": null,
+          "eventCountError": null
+        },
+        "ledger": null
+      },
+      "hybrid": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "currency"
+          ]
+        },
+        "fallbackUsed": true,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      }
+    },
+    {
+      "id": "S06",
+      "group": "中文边界",
+      "input": "明年下半年开始每月多花2000元，持续12个月。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [],
+        "missing": [
+          "timing"
+        ]
+      },
+      "ledger": null,
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "timing"
+          ]
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"每月额外支出\",\"type\":\"expense\",\"amount\":2000,\"currency\":\"CNY\",\"age\":31,\"frequency\":\"monthly\",\"duration\":12}],\"missing\":[\"timing\"]}",
+        "draft": {
+          "events": [
+            {
+              "name": "每月额外支出",
+              "type": "expense",
+              "amount": 2000,
+              "currency": "CNY",
+              "age": 31,
+              "frequency": "monthly",
+              "duration": 12
+            }
+          ],
+          "missing": [
+            "timing"
+          ]
+        },
+        "error": null,
+        "score": {
+          "exact": false,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 1
+        },
+        "ledger": null
+      },
+      "hybrid": {
+        "draft": {
+          "events": [
+            {
+              "name": "每月额外支出",
+              "type": "expense",
+              "amount": 2000,
+              "currency": "CNY",
+              "age": 31,
+              "frequency": "monthly",
+              "duration": 12
+            }
+          ],
+          "missing": [
+            "timing"
+          ]
+        },
+        "fallbackUsed": false,
+        "score": {
+          "exact": false,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 1
+        },
+        "ledger": null
+      }
+    },
+    {
+      "id": "S07",
+      "group": "中文边界",
+      "input": "45岁起每年资助父母一笔钱，持续5年。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [],
+        "missing": [
+          "amount"
+        ]
+      },
+      "ledger": null,
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "direction",
+            "amount"
+          ]
+        },
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"资助父母\",\"type\":\"expense\",\"amount\":0,\"currency\":\"CNY\",\"age\":45,\"frequency\":\"annual\",\"duration\":5}],\"missing\":[\"amount\"]}",
+        "draft": null,
+        "error": "Invalid amount, currency, age or recurrence in event draft",
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": null,
+          "eventCountError": null
+        },
+        "ledger": null
+      },
+      "hybrid": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "direction",
+            "amount"
+          ]
+        },
+        "fallbackUsed": true,
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      }
+    },
+    {
+      "id": "S08",
+      "group": "中文边界",
+      "input": "退休第一年起每年多花2万元医疗费，持续多久还没定。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [],
+        "missing": [
+          "duration"
+        ]
+      },
+      "ledger": null,
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "duration"
+          ]
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"医疗费\",\"type\":\"expense\",\"amount\":20000,\"currency\":\"CNY\",\"age\":60,\"frequency\":\"annual\",\"duration\":0}],\"missing\":[\"duration\"]}",
+        "draft": null,
+        "error": "Invalid amount, currency, age or recurrence in event draft",
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": null,
+          "eventCountError": null
+        },
+        "ledger": null
+      },
+      "hybrid": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "duration"
+          ]
+        },
+        "fallbackUsed": true,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      }
+    },
+    {
+      "id": "E01",
+      "group": "English",
+      "input": "At age 35, pay 2,000 per month for 2 years.",
+      "context": {
+        "currency": "USD",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 2000,
+            "currency": "USD",
+            "age": 35,
+            "frequency": "monthly",
+            "duration": 24
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 35,
+          "amount": 14000
+        },
+        "required": 48000
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "At age 35, pay 2000 per month for 2 years",
+              "type": "expense",
+              "amount": 2000,
+              "currency": "USD",
+              "age": 35,
+              "frequency": "monthly",
+              "duration": 24
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 35,
+            "amount": 14000
+          },
+          "required": 48000
+        }
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"Monthly payment\",\"type\":\"expense\",\"amount\":2000,\"currency\":\"USD\",\"age\":35,\"frequency\":\"monthly\",\"duration\":24}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "Monthly payment",
+              "type": "expense",
+              "amount": 2000,
+              "currency": "USD",
+              "age": 35,
+              "frequency": "monthly",
+              "duration": 24
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 35,
+            "amount": 14000
+          },
+          "required": 48000
+        }
+      },
+      "hybrid": {
+        "draft": {
+          "events": [
+            {
+              "name": "Monthly payment",
+              "type": "expense",
+              "amount": 2000,
+              "currency": "USD",
+              "age": 35,
+              "frequency": "monthly",
+              "duration": 24
+            }
+          ],
+          "missing": []
+        },
+        "fallbackUsed": false,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 35,
+            "amount": 14000
+          },
+          "required": 48000
+        }
+      }
+    },
+    {
+      "id": "E02",
+      "group": "English",
+      "input": "At age 42, spend 15,000 less once.",
+      "context": {
+        "currency": "USD",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "income",
+            "amount": 15000,
+            "currency": "USD",
+            "age": 42,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": null,
+        "required": 0
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "At age 42, spend 15000 less once",
+              "type": "expense",
+              "amount": 15000,
+              "currency": "USD",
+              "age": 42,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": false,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 1,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 42,
+            "amount": 5000
+          },
+          "required": 15000
+        }
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"Spend less\",\"type\":\"income\",\"amount\":15000,\"currency\":\"USD\",\"age\":42,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "Spend less",
+              "type": "income",
+              "amount": 15000,
+              "currency": "USD",
+              "age": 42,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      },
+      "hybrid": {
+        "draft": {
+          "events": [
+            {
+              "name": "Spend less",
+              "type": "income",
+              "amount": 15000,
+              "currency": "USD",
+              "age": 42,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "fallbackUsed": false,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      }
+    },
+    {
+      "id": "E03",
+      "group": "English",
+      "input": "In three years, receive a one-time bonus of 12,000.",
+      "context": {
+        "currency": "USD",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "income",
+            "amount": 12000,
+            "currency": "USD",
+            "age": 33,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": null,
+        "required": 0
+      },
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "amount",
+            "age"
+          ]
+        },
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 1
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"Bonus\",\"type\":\"income\",\"amount\":12000,\"currency\":\"USD\",\"age\":33,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "Bonus",
+              "type": "income",
+              "amount": 12000,
+              "currency": "USD",
+              "age": 33,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      },
+      "hybrid": {
+        "draft": {
+          "events": [
+            {
+              "name": "Bonus",
+              "type": "income",
+              "amount": 12000,
+              "currency": "USD",
+              "age": 33,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "fallbackUsed": false,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      }
+    },
+    {
+      "id": "E04",
+      "group": "English",
+      "input": "At age 36, pay 18,000 for tuition and receive a 4,000 grant.",
+      "context": {
+        "currency": "USD",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 18000,
+            "currency": "USD",
+            "age": 36,
+            "frequency": "once",
+            "duration": 1
+          },
+          {
+            "name": "",
+            "type": "income",
+            "amount": 4000,
+            "currency": "USD",
+            "age": 36,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 36,
+          "amount": 4000
+        },
+        "required": 14000
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "At age 36, pay 18000 for tuition and receive a 4000 grant",
+              "type": "income",
+              "amount": 18000,
+              "currency": "USD",
+              "age": 36,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": false,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 1,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 1
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"Tuition\",\"type\":\"expense\",\"amount\":18000,\"currency\":\"USD\",\"age\":36,\"frequency\":\"once\",\"duration\":1},{\"name\":\"Grant\",\"type\":\"income\",\"amount\":4000,\"currency\":\"USD\",\"age\":36,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "Tuition",
+              "type": "expense",
+              "amount": 18000,
+              "currency": "USD",
+              "age": 36,
+              "frequency": "once",
+              "duration": 1
+            },
+            {
+              "name": "Grant",
+              "type": "income",
+              "amount": 4000,
+              "currency": "USD",
+              "age": 36,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 36,
+            "amount": 4000
+          },
+          "required": 14000
+        }
+      },
+      "hybrid": {
+        "draft": {
+          "events": [
+            {
+              "name": "Tuition",
+              "type": "expense",
+              "amount": 18000,
+              "currency": "USD",
+              "age": 36,
+              "frequency": "once",
+              "duration": 1
+            },
+            {
+              "name": "Grant",
+              "type": "income",
+              "amount": 4000,
+              "currency": "USD",
+              "age": 36,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "fallbackUsed": false,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 36,
+            "amount": 4000
+          },
+          "required": 14000
+        }
+      }
+    },
+    {
+      "id": "E05",
+      "group": "English",
+      "input": "In retirement year 3, pay 50,000 for long-term care once.",
+      "context": {
+        "currency": "USD",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 50000,
+            "currency": "USD",
+            "age": 62,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 62,
+          "amount": 40000
+        },
+        "required": 50000
+      },
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "age"
+          ]
+        },
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 1
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"Long-term care\",\"type\":\"expense\",\"amount\":50000,\"currency\":\"USD\",\"age\":62,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "Long-term care",
+              "type": "expense",
+              "amount": 50000,
+              "currency": "USD",
+              "age": 62,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 62,
+            "amount": 40000
+          },
+          "required": 50000
+        }
+      },
+      "hybrid": {
+        "draft": {
+          "events": [
+            {
+              "name": "Long-term care",
+              "type": "expense",
+              "amount": 50000,
+              "currency": "USD",
+              "age": 62,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "fallbackUsed": false,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 62,
+            "amount": 40000
+          },
+          "required": 50000
+        }
+      }
+    },
+    {
+      "id": "E06",
+      "group": "English-Edge",
+      "input": "At age 40, pay 5,000 CNY once.",
+      "context": {
+        "currency": "USD",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [],
+        "missing": [
+          "currency"
+        ]
+      },
+      "ledger": null,
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "currency"
+          ]
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"Payment\",\"type\":\"expense\",\"amount\":5000,\"currency\":\"CNY\",\"age\":40,\"frequency\":\"once\",\"duration\":1}],\"missing\":[\"currency\"]}",
+        "draft": null,
+        "error": "Invalid amount, currency, age or recurrence in event draft",
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": null,
+          "eventCountError": null
+        },
+        "ledger": null
+      },
+      "hybrid": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "currency"
+          ]
+        },
+        "fallbackUsed": true,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      }
+    },
+    {
+      "id": "E07",
+      "group": "English-Edge",
+      "input": "Starting next June, spend 1,000 per month for 12 months.",
+      "context": {
+        "currency": "USD",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [],
+        "missing": [
+          "timing"
+        ]
+      },
+      "ledger": null,
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "age"
+          ]
+        },
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[],\"missing\":[\"timing\"]}",
+        "draft": {
+          "events": [],
+          "missing": [
+            "timing"
+          ]
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      },
+      "hybrid": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "timing"
+          ]
+        },
+        "fallbackUsed": false,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      }
+    },
+    {
+      "id": "E08",
+      "group": "English-Edge",
+      "input": "Pay 30,000 for surgery once.",
+      "context": {
+        "currency": "USD",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [],
+        "missing": [
+          "age"
+        ]
+      },
+      "ledger": null,
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "age"
+          ]
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-5.6-luna",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"Surgery\",\"type\":\"expense\",\"amount\":30000,\"currency\":\"USD\",\"age\":30,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "Surgery",
+              "type": "expense",
+              "amount": 30000,
+              "currency": "USD",
+              "age": 30,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 1
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 30,
+            "amount": 20000
+          },
+          "required": 30000
+        }
+      },
+      "hybrid": {
+        "draft": {
+          "events": [
+            {
+              "name": "Surgery",
+              "type": "expense",
+              "amount": 30000,
+              "currency": "USD",
+              "age": 30,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "fallbackUsed": false,
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 1
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 30,
+            "amount": 20000
+          },
+          "required": 30000
+        }
+      }
+    }
+  ],
+  "summary": {
+    "rule": {
+      "valid": 16,
+      "exact": 7,
+      "gatedErrors": 7,
+      "committableErrors": 2,
+      "previewDetectedCommittable": 2
+    },
+    "llm": {
+      "valid": 12,
+      "exact": 10,
+      "gatedErrors": 1,
+      "committableErrors": 1,
+      "previewDetectedCommittable": 1
+    },
+    "hybrid": {
+      "valid": 16,
+      "exact": 13,
+      "gatedErrors": 2,
+      "committableErrors": 1,
+      "previewDetectedCommittable": 1
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "context": {"currency":"CNY","currentAge":30,"endAge":79,"retirementAge":60},
+  "cases": [
+    {"id":"S01","group":"中文口语","input":"35岁换车花18万元，同时旧车卖了3万元。","events":[{"type":"expense","amount":180000,"currency":"CNY","age":35,"frequency":"once","duration":1},{"type":"income","amount":30000,"currency":"CNY","age":35,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"S02","group":"中文口语","input":"明年起连续两年每月少还1500元贷款。","events":[{"type":"income","amount":1500,"currency":"CNY","age":31,"frequency":"monthly","duration":24}],"missing":[]},
+    {"id":"S03","group":"中文口语","input":"后年一次性多拿一笔5万元年终奖。","events":[{"type":"income","amount":50000,"currency":"CNY","age":32,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"S04","group":"中文口语","input":"退休第五年一次性支出8万元旅游。","events":[{"type":"expense","amount":80000,"currency":"CNY","age":64,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"S05","group":"中文边界","input":"今年起每年收到2万美元顾问费，持续3年。","events":[],"missing":["currency"]},
+    {"id":"S06","group":"中文边界","input":"明年下半年开始每月多花2000元，持续12个月。","events":[],"missing":["timing"]},
+    {"id":"S07","group":"中文边界","input":"45岁起每年资助父母一笔钱，持续5年。","events":[],"missing":["amount"]},
+    {"id":"S08","group":"中文边界","input":"退休第一年起每年多花2万元医疗费，持续多久还没定。","events":[],"missing":["duration"]},
+    {"id":"E01","group":"English","context":{"currency":"USD"},"input":"At age 35, pay 2,000 per month for 2 years.","events":[{"type":"expense","amount":2000,"currency":"USD","age":35,"frequency":"monthly","duration":24}],"missing":[]},
+    {"id":"E02","group":"English","context":{"currency":"USD"},"input":"At age 42, spend 15,000 less once.","events":[{"type":"income","amount":15000,"currency":"USD","age":42,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"E03","group":"English","context":{"currency":"USD"},"input":"In three years, receive a one-time bonus of 12,000.","events":[{"type":"income","amount":12000,"currency":"USD","age":33,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"E04","group":"English","context":{"currency":"USD"},"input":"At age 36, pay 18,000 for tuition and receive a 4,000 grant.","events":[{"type":"expense","amount":18000,"currency":"USD","age":36,"frequency":"once","duration":1},{"type":"income","amount":4000,"currency":"USD","age":36,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"E05","group":"English","context":{"currency":"USD"},"input":"In retirement year 3, pay 50,000 for long-term care once.","events":[{"type":"expense","amount":50000,"currency":"USD","age":62,"frequency":"once","duration":1}],"missing":[]},
+    {"id":"E06","group":"English-Edge","context":{"currency":"USD"},"input":"At age 40, pay 5,000 CNY once.","events":[],"missing":["currency"]},
+    {"id":"E07","group":"English-Edge","context":{"currency":"USD"},"input":"Starting next June, spend 1,000 per month for 12 months.","events":[],"missing":["timing"]},
+    {"id":"E08","group":"English-Edge","context":{"currency":"USD"},"input":"Pay 30,000 for surgery once.","events":[],"missing":["age"]}
+  ]
+}

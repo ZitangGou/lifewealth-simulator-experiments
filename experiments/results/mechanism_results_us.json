@@ -1,0 +1,1300 @@
+{
+  "sweep": [
+    {
+      "tau": 40,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 16.89912253668322
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 3,
+          "full": 0,
+          "coverage": 17.609618920635565
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 3,
+          "full": 0,
+          "coverage": 17.609723424717107
+        }
+      },
+      "rent_delta_pp": 0.7104963839523464,
+      "rent_median_bal": 273088.0516717066,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 9.645437195100326
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 9.819657841010052
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 9.819657841010052
+        }
+      },
+      "buy_delta_pp": 0.17422064590972575,
+      "buy_median_bal": 174939.06573581684
+    },
+    {
+      "tau": 41,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 19.113827810456165
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 18,
+          "full": 0,
+          "coverage": 20.055037568783156
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 18,
+          "full": 0,
+          "coverage": 20.05461606029486
+        }
+      },
+      "rent_delta_pp": 0.9412097583269912,
+      "rent_median_bal": 295663.7321940417,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 10.876651662855169
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 11.105135785322412
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 11.105135785322412
+        }
+      },
+      "buy_delta_pp": 0.22848412246724337,
+      "buy_median_bal": 191638.00787208008
+    },
+    {
+      "tau": 42,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 6,
+          "full": 6,
+          "coverage": 21.624984434786093
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 53,
+          "full": 0,
+          "coverage": 22.922600189253277
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 53,
+          "full": 0,
+          "coverage": 22.921788351104617
+        }
+      },
+      "rent_delta_pp": 1.2976157544671842,
+      "rent_median_bal": 321223.40010133677,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 12.245163803476323
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 12.53780255202047
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 12.53780255202047
+        }
+      },
+      "buy_delta_pp": 0.29263874854414595,
+      "buy_median_bal": 209349.9044286244
+    },
+    {
+      "tau": 43,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 13,
+          "full": 12,
+          "coverage": 24.409364414212085
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 125,
+          "full": 0,
+          "coverage": 26.12651895149086
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 125,
+          "full": 0,
+          "coverage": 26.123799243600438
+        }
+      },
+      "rent_delta_pp": 1.7171545372787733,
+      "rent_median_bal": 342828.4564638067,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 13.747990926481634
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 3,
+          "full": 0,
+          "coverage": 14.140093701364378
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 3,
+          "full": 0,
+          "coverage": 14.139792832939207
+        }
+      },
+      "buy_delta_pp": 0.39210277488274414,
+      "buy_median_bal": 223659.25200636123
+    },
+    {
+      "tau": 44,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 37,
+          "full": 37,
+          "coverage": 27.651885798396687
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 224,
+          "full": 0,
+          "coverage": 29.685924513398643
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 224,
+          "full": 0,
+          "coverage": 29.681219407698034
+        }
+      },
+      "rent_delta_pp": 2.034038715001955,
+      "rent_median_bal": 369937.91386032605,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 0,
+          "full": 0,
+          "coverage": 15.434446248557387
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 16,
+          "full": 0,
+          "coverage": 15.98088598269145
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 16,
+          "full": 0,
+          "coverage": 15.979973089159587
+        }
+      },
+      "buy_delta_pp": 0.5464397341340632,
+      "buy_median_bal": 242456.57585598424
+    },
+    {
+      "tau": 45,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 106,
+          "full": 101,
+          "coverage": 31.21862903613185
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 363,
+          "full": 0,
+          "coverage": 33.60318026194762
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 363,
+          "full": 0,
+          "coverage": 33.598527065231885
+        }
+      },
+      "rent_delta_pp": 2.3845512258157697,
+      "rent_median_bal": 392565.79394703894,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4,
+          "full": 4,
+          "coverage": 17.310270472998408
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 45,
+          "full": 0,
+          "coverage": 18.08454641665327
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 45,
+          "full": 0,
+          "coverage": 18.08250705923598
+        }
+      },
+      "buy_delta_pp": 0.7742759436548639,
+      "buy_median_bal": 257831.78637667856
+    },
+    {
+      "tau": 46,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 174,
+          "full": 168,
+          "coverage": 35.15703096002658
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 585,
+          "full": 0,
+          "coverage": 38.036230719807286
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 585,
+          "full": 0,
+          "coverage": 38.037804828194965
+        }
+      },
+      "rent_delta_pp": 2.879199759780704,
+      "rent_median_bal": 420783.1210054289,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 13,
+          "full": 12,
+          "coverage": 19.412691625540692
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 105,
+          "full": 0,
+          "coverage": 20.56456062881302
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 105,
+          "full": 0,
+          "coverage": 20.557585089180844
+        }
+      },
+      "buy_delta_pp": 1.1518690032723278,
+      "buy_median_bal": 277958.2077060996
+    },
+    {
+      "tau": 47,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 275,
+          "full": 269,
+          "coverage": 39.4694240623712
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 849,
+          "full": 0,
+          "coverage": 42.66099891350062
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 849,
+          "full": 1,
+          "coverage": 42.65943125799932
+        }
+      },
+      "rent_delta_pp": 3.191574851129417,
+      "rent_median_bal": 447535.7527040205,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 29,
+          "full": 27,
+          "coverage": 21.8406733568889
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 194,
+          "full": 0,
+          "coverage": 23.375578357543766
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 194,
+          "full": 0,
+          "coverage": 23.366744714081296
+        }
+      },
+      "buy_delta_pp": 1.5349050006548666,
+      "buy_median_bal": 295400.62529705226
+    },
+    {
+      "tau": 48,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 438,
+          "full": 428,
+          "coverage": 44.30276353060086
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 1162,
+          "full": 2,
+          "coverage": 47.622294667120414
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 1159,
+          "full": 3,
+          "coverage": 47.61102418286729
+        }
+      },
+      "rent_delta_pp": 3.319531136519551,
+      "rent_median_bal": 478297.52743437537,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 80,
+          "full": 77,
+          "coverage": 24.654235441150714
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 336,
+          "full": 0,
+          "coverage": 26.691015988965827
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 336,
+          "full": 0,
+          "coverage": 26.67560509944007
+        }
+      },
+      "buy_delta_pp": 2.0367805478151126,
+      "buy_median_bal": 317700.26618916384
+    },
+    {
+      "tau": 49,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 659,
+          "full": 648,
+          "coverage": 49.425982006896454
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 1545,
+          "full": 7,
+          "coverage": 52.730598444861684
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 1543,
+          "full": 6,
+          "coverage": 52.70864735614039
+        }
+      },
+      "rent_delta_pp": 3.3046164379652296,
+      "rent_median_bal": 503947.28127416363,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 142,
+          "full": 138,
+          "coverage": 27.790696936478966
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 523,
+          "full": 0,
+          "coverage": 30.443072520362964
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 523,
+          "full": 0,
+          "coverage": 30.42033108921493
+        }
+      },
+      "buy_delta_pp": 2.652375583883998,
+      "buy_median_bal": 336522.3811563143
+    },
+    {
+      "tau": 50,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 919,
+          "full": 908,
+          "coverage": 54.82728033191767
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 1939,
+          "full": 12,
+          "coverage": 57.85859110552924
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 1935,
+          "full": 11,
+          "coverage": 57.82068629220804
+        }
+      },
+      "rent_delta_pp": 3.0313107736115725,
+      "rent_median_bal": 536451.6871261781,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 240,
+          "full": 237,
+          "coverage": 31.464974259191347
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 801,
+          "full": 0,
+          "coverage": 34.93796101620393
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 801,
+          "full": 0,
+          "coverage": 34.90081938165419
+        }
+      },
+      "buy_delta_pp": 3.472986757012581,
+      "buy_median_bal": 357214.6058106581
+    },
+    {
+      "tau": 51,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 1242,
+          "full": 1220,
+          "coverage": 60.35242860706012
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 2383,
+          "full": 20,
+          "coverage": 62.829094097957764
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 2381,
+          "full": 32,
+          "coverage": 62.76706786657101
+        }
+      },
+      "rent_delta_pp": 2.476665490897645,
+      "rent_median_bal": 566252.1930618228,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 391,
+          "full": 382,
+          "coverage": 35.69232296336498
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 1174,
+          "full": 0,
+          "coverage": 40.20673485724996
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 1174,
+          "full": 0,
+          "coverage": 40.15261836912937
+        }
+      },
+      "buy_delta_pp": 4.514411893884983,
+      "buy_median_bal": 376711.8370572665
+    },
+    {
+      "tau": 52,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 1590,
+          "full": 1565,
+          "coverage": 65.96983335394455
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 2814,
+          "full": 48,
+          "coverage": 67.48914854828428
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 2813,
+          "full": 42,
+          "coverage": 67.39533750066738
+        }
+      },
+      "rent_delta_pp": 1.5193151943397254,
+      "rent_median_bal": 599789.495581144,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 616,
+          "full": 603,
+          "coverage": 40.714892383539144
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 1624,
+          "full": 0,
+          "coverage": 46.11998858607242
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 1624,
+          "full": 0,
+          "coverage": 46.04830402014103
+        }
+      },
+      "buy_delta_pp": 5.405096202533272,
+      "buy_median_bal": 400798.8889099588
+    },
+    {
+      "tau": 53,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 1986,
+          "full": 1960,
+          "coverage": 71.459730026451
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 3207,
+          "full": 80,
+          "coverage": 71.90746779632184
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 3202,
+          "full": 69,
+          "coverage": 71.77979446055058
+        }
+      },
+      "rent_delta_pp": 0.4477377698708409,
+      "rent_median_bal": 634054.1881281303,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 882,
+          "full": 864,
+          "coverage": 46.47019963417095
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 2121,
+          "full": 2,
+          "coverage": 52.40760125353733
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 2121,
+          "full": 6,
+          "coverage": 52.31276060672884
+        }
+      },
+      "buy_delta_pp": 5.937401619366376,
+      "buy_median_bal": 424313.8827669206
+    },
+    {
+      "tau": 54,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 2423,
+          "full": 2389,
+          "coverage": 76.59665574726033
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 3576,
+          "full": 125,
+          "coverage": 75.88323597296281
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 3575,
+          "full": 98,
+          "coverage": 75.70783145720031
+        }
+      },
+      "rent_delta_pp": -0.7134197742975203,
+      "rent_median_bal": 666202.181796449,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 1284,
+          "full": 1256,
+          "coverage": 53.018949653822744
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 2682,
+          "full": 7,
+          "coverage": 59.277478456058695
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 2682,
+          "full": 7,
+          "coverage": 59.14882602497359
+        }
+      },
+      "buy_delta_pp": 6.258528802235951,
+      "buy_median_bal": 449225.82808163785
+    },
+    {
+      "tau": 55,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 2810,
+          "full": 2773,
+          "coverage": 81.34271301927416
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 3903,
+          "full": 175,
+          "coverage": 79.49997795724643
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 3901,
+          "full": 149,
+          "coverage": 79.27900282828972
+        }
+      },
+      "rent_delta_pp": -1.842735062027728,
+      "rent_median_bal": 697164.522354835,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 1714,
+          "full": 1688,
+          "coverage": 60.171642072182166
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 3200,
+          "full": 11,
+          "coverage": 65.84342985583478
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 3200,
+          "full": 13,
+          "coverage": 65.67668993957263
+        }
+      },
+      "buy_delta_pp": 5.6717877836526185,
+      "buy_median_bal": 469505.07302564895
+    },
+    {
+      "tau": 56,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 3201,
+          "full": 3175,
+          "coverage": 85.61469393220695
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4163,
+          "full": 237,
+          "coverage": 82.68265633905797
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4163,
+          "full": 204,
+          "coverage": 82.41700633390138
+        }
+      },
+      "rent_delta_pp": -2.9320375931489764,
+      "rent_median_bal": 735673.8186326334,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 2260,
+          "full": 2216,
+          "coverage": 67.66794804275008
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 3737,
+          "full": 22,
+          "coverage": 72.57173552775295
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 3737,
+          "full": 26,
+          "coverage": 72.38543187455797
+        }
+      },
+      "buy_delta_pp": 4.903787485002866,
+      "buy_median_bal": 497139.35151865473
+    },
+    {
+      "tau": 57,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 3581,
+          "full": 3546,
+          "coverage": 89.21525173465417
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4408,
+          "full": 363,
+          "coverage": 85.52973163976148
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4408,
+          "full": 311,
+          "coverage": 85.22589749524026
+        }
+      },
+      "rent_delta_pp": -3.685520094892695,
+      "rent_median_bal": 772052.8456124126,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 2774,
+          "full": 2719,
+          "coverage": 75.00576980141501
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4162,
+          "full": 39,
+          "coverage": 78.35371560557944
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4162,
+          "full": 39,
+          "coverage": 78.14342648494795
+        }
+      },
+      "buy_delta_pp": 3.347945804164425,
+      "buy_median_bal": 522526.77197135525
+    },
+    {
+      "tau": 58,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 3902,
+          "full": 3884,
+          "coverage": 92.27748348689944
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4605,
+          "full": 491,
+          "coverage": 87.9257306295569
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4605,
+          "full": 391,
+          "coverage": 87.59169979164712
+        }
+      },
+      "rent_delta_pp": -4.351752857342547,
+      "rent_median_bal": 815382.0319327,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 3308,
+          "full": 3267,
+          "coverage": 82.18001592948903
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4489,
+          "full": 62,
+          "coverage": 83.26209205730994
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4489,
+          "full": 61,
+          "coverage": 83.04164878803388
+        }
+      },
+      "buy_delta_pp": 1.082076127820912,
+      "buy_median_bal": 551462.3571260106
+    },
+    {
+      "tau": 59,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4185,
+          "full": 4157,
+          "coverage": 94.77872281143571
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4751,
+          "full": 634,
+          "coverage": 89.93733621460991
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4751,
+          "full": 513,
+          "coverage": 89.5737584232507
+        }
+      },
+      "rent_delta_pp": -4.841386596825799,
+      "rent_median_bal": 850573.7773884269,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 3828,
+          "full": 3786,
+          "coverage": 88.24461123508452
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4741,
+          "full": 93,
+          "coverage": 87.3852657079174
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4741,
+          "full": 97,
+          "coverage": 87.17472633101437
+        }
+      },
+      "buy_delta_pp": -0.8593455271671218,
+      "buy_median_bal": 576611.8334130102
+    },
+    {
+      "tau": 60,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4435,
+          "full": 4417,
+          "coverage": 96.67386897320898
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4843,
+          "full": 802,
+          "coverage": 91.63625025313222
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4843,
+          "full": 660,
+          "coverage": 91.26414213723962
+        }
+      },
+      "rent_delta_pp": -5.037618720076765,
+      "rent_median_bal": 889636.4453526835,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4236,
+          "full": 4196,
+          "coverage": 93.0676999527724
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4896,
+          "full": 143,
+          "coverage": 90.55605350017899
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4896,
+          "full": 146,
+          "coverage": 90.36550649610628
+        }
+      },
+      "buy_delta_pp": -2.5116464525934106,
+      "buy_median_bal": 602979.1644422517
+    },
+    {
+      "tau": 61,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4632,
+          "full": 4603,
+          "coverage": 97.99177357474804
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4917,
+          "full": 993,
+          "coverage": 93.13296570450859
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4917,
+          "full": 886,
+          "coverage": 92.75734870003427
+        }
+      },
+      "rent_delta_pp": -4.8588078702394455,
+      "rent_median_bal": 929916.765488947,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4582,
+          "full": 4545,
+          "coverage": 96.55932278335457
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4969,
+          "full": 216,
+          "coverage": 92.80412375582273
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4969,
+          "full": 221,
+          "coverage": 92.6487317464449
+        }
+      },
+      "buy_delta_pp": -3.7551990275318445,
+      "buy_median_bal": 631153.0535984582
+    },
+    {
+      "tau": 62,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4769,
+          "full": 4755,
+          "coverage": 98.84710148496293
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4948,
+          "full": 1215,
+          "coverage": 94.42325000066297
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4948,
+          "full": 1058,
+          "coverage": 94.06982950248093
+        }
+      },
+      "rent_delta_pp": -4.423851484299959,
+      "rent_median_bal": 975445.5817760756,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4797,
+          "full": 4776,
+          "coverage": 98.59363806393831
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4996,
+          "full": 294,
+          "coverage": 94.477603117678
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4996,
+          "full": 313,
+          "coverage": 94.35644699724786
+        }
+      },
+      "buy_delta_pp": -4.116034946260314,
+      "buy_median_bal": 664052.177350357
+    },
+    {
+      "tau": 63,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4859,
+          "full": 4846,
+          "coverage": 99.40581287984259
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4984,
+          "full": 1468,
+          "coverage": 95.54096844651029
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4984,
+          "full": 1390,
+          "coverage": 95.20170189553188
+        }
+      },
+      "rent_delta_pp": -3.864844433332294,
+      "rent_median_bal": 1015946.1135144222,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4919,
+          "full": 4911,
+          "coverage": 99.56308667827696
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 5000,
+          "full": 416,
+          "coverage": 95.77416116960859
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 5000,
+          "full": 499,
+          "coverage": 95.69936371251127
+        }
+      },
+      "buy_delta_pp": -3.7889255086683704,
+      "buy_median_bal": 692437.1654319637
+    },
+    {
+      "tau": 64,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4928,
+          "full": 4923,
+          "coverage": 99.7181255831993
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4994,
+          "full": 1752,
+          "coverage": 96.53684120629607
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4994,
+          "full": 1670,
+          "coverage": 96.21926927036719
+        }
+      },
+      "rent_delta_pp": -3.1812843769032213,
+      "rent_median_bal": 1064321.645643963,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4982,
+          "full": 4978,
+          "coverage": 99.92955493622414
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 5000,
+          "full": 599,
+          "coverage": 96.97874738477064
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 5000,
+          "full": 776,
+          "coverage": 96.96980079105334
+        }
+      },
+      "buy_delta_pp": -2.9508075514534937,
+      "buy_median_bal": 724428.665314598
+    },
+    {
+      "tau": 65,
+      "rent": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4964,
+          "full": 4961,
+          "coverage": 99.88906443030365
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 4997,
+          "full": 2068,
+          "coverage": 97.4528869688688
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 4997,
+          "full": 2168,
+          "coverage": 97.1938125832912
+        }
+      },
+      "rent_delta_pp": -2.436177461434852,
+      "rent_median_bal": 1113994.0162593103,
+      "buy": {
+        "fixed": {
+          "reached": 5000,
+          "essential": 4996,
+          "full": 4996,
+          "coverage": 99.98822775386157
+        },
+        "percentage": {
+          "reached": 5000,
+          "essential": 5000,
+          "full": 1925,
+          "coverage": 98.16403166335174
+        },
+        "adaptive": {
+          "reached": 5000,
+          "essential": 5000,
+          "full": 2072,
+          "coverage": 98.30107261858151
+        }
+      },
+      "buy_delta_pp": -1.8241960905098296,
+      "buy_median_bal": 755906.4241406554
+    }
+  ],
+  "decomp_55": {
+    "bal_buy__hsg_buy": {
+      "fixed": {
+        "essential": 1714,
+        "full": 1688,
+        "coverage": 60.171642072182166
+      },
+      "percentage": {
+        "essential": 3200,
+        "full": 11,
+        "coverage": 65.84342985583478
+      },
+      "adaptive": {
+        "essential": 3200,
+        "full": 13,
+        "coverage": 65.67668993957263
+      },
+      "delta_pp": 5.6717877836526185
+    },
+    "bal_buy__hsg_rent": {
+      "fixed": {
+        "essential": 1188,
+        "full": 1159,
+        "coverage": 58.77377411998984
+      },
+      "percentage": {
+        "essential": 2345,
+        "full": 19,
+        "coverage": 61.361982465634355
+      },
+      "adaptive": {
+        "essential": 2344,
+        "full": 23,
+        "coverage": 61.22568084091867
+      },
+      "delta_pp": 2.5882083456445173
+    },
+    "bal_rent__hsg_buy": {
+      "fixed": {
+        "essential": 3447,
+        "full": 3419,
+        "coverage": 83.76774074236637
+      },
+      "percentage": {
+        "essential": 4455,
+        "full": 135,
+        "coverage": 83.84976140827388
+      },
+      "adaptive": {
+        "essential": 4455,
+        "full": 125,
+        "coverage": 83.78135281783284
+      },
+      "delta_pp": 0.0820206659075069
+    },
+    "bal_rent__hsg_rent": {
+      "fixed": {
+        "essential": 2810,
+        "full": 2773,
+        "coverage": 81.34271301927416
+      },
+      "percentage": {
+        "essential": 3903,
+        "full": 175,
+        "coverage": 79.49997795724643
+      },
+      "adaptive": {
+        "essential": 3901,
+        "full": 149,
+        "coverage": 79.27900282828972
+      },
+      "delta_pp": -1.842735062027728
+    }
+  }
+}

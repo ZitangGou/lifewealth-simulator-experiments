@@ -1,0 +1,406 @@
+{
+  "ages": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "paths": 5000,
+  "lifecycle": {
+    "target_pct": 90,
+    "markers": [
+      {
+        "profile": "CN",
+        "housing": "rent",
+        "age": 47,
+        "pct": 92.02
+      },
+      {
+        "profile": "CN",
+        "housing": "buy",
+        "age": 55,
+        "pct": 60.78
+      },
+      {
+        "profile": "US",
+        "housing": "buy",
+        "age": 55,
+        "pct": 33.76
+      },
+      {
+        "profile": "US",
+        "housing": "buy",
+        "age": 61,
+        "pct": 90.9
+      }
+    ],
+    "CN": {
+      "rent": [
+        5.72,
+        13.16,
+        25.04,
+        38.64,
+        56.14,
+        72.36,
+        84.42,
+        92.02,
+        96.6,
+        99.04,
+        99.88,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "buy": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.02,
+        0.12,
+        0.5,
+        1.9,
+        7.14,
+        22.02,
+        50.06,
+        60.78,
+        60.78,
+        60.78,
+        60.78,
+        60.78,
+        60.78,
+        60.78,
+        60.78,
+        60.78,
+        60.78,
+        60.78
+      ]
+    },
+    "US": {
+      "rent": [
+        0.0,
+        0.0,
+        0.12,
+        0.24,
+        0.74,
+        2.02,
+        3.36,
+        5.38,
+        8.56,
+        12.96,
+        18.16,
+        24.4,
+        31.3,
+        39.2,
+        47.78,
+        55.46,
+        63.5,
+        70.92,
+        77.68,
+        83.14,
+        88.34,
+        92.06,
+        95.1,
+        96.92,
+        98.46,
+        99.22
+      ],
+      "buy": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.08,
+        0.24,
+        0.54,
+        1.54,
+        2.76,
+        4.74,
+        7.64,
+        12.06,
+        17.28,
+        25.12,
+        33.76,
+        44.32,
+        54.38,
+        65.34,
+        75.72,
+        83.92,
+        90.9,
+        95.52,
+        98.22,
+        99.56,
+        99.92
+      ]
+    }
+  },
+  "withdrawals": {
+    "rules": [
+      "Fixed",
+      "4% of balance",
+      "Switch"
+    ],
+    "bars": {
+      "CN": {
+        "reached": 3039,
+        "essential": [
+          3039,
+          3039,
+          3039
+        ],
+        "full": [
+          3039,
+          1,
+          1
+        ]
+      },
+      "US": {
+        "reached": 5000,
+        "essential": [
+          1714,
+          3200,
+          3200
+        ],
+        "full": [
+          1688,
+          11,
+          13
+        ]
+      }
+    },
+    "sweep": {
+      "rent": [
+        0.7104963839523464,
+        0.9412097583269912,
+        1.2976157544671842,
+        1.7171545372787733,
+        2.034038715001955,
+        2.3845512258157697,
+        2.879199759780704,
+        3.191574851129417,
+        3.319531136519551,
+        3.3046164379652296,
+        3.0313107736115725,
+        2.476665490897645,
+        1.5193151943397254,
+        0.4477377698708409,
+        -0.7134197742975203,
+        -1.842735062027728,
+        -2.9320375931489764,
+        -3.685520094892695,
+        -4.351752857342547,
+        -4.841386596825799,
+        -5.037618720076765,
+        -4.8588078702394455,
+        -4.423851484299959,
+        -3.864844433332294,
+        -3.1812843769032213,
+        -2.436177461434852
+      ],
+      "buy": [
+        0.17422064590972575,
+        0.22848412246724337,
+        0.29263874854414595,
+        0.39210277488274414,
+        0.5464397341340632,
+        0.7742759436548639,
+        1.1518690032723278,
+        1.5349050006548666,
+        2.0367805478151126,
+        2.652375583883998,
+        3.472986757012581,
+        4.514411893884983,
+        5.405096202533272,
+        5.937401619366376,
+        6.258528802235951,
+        5.6717877836526185,
+        4.903787485002866,
+        3.347945804164425,
+        1.082076127820912,
+        -0.8593455271671218,
+        -2.5116464525934106,
+        -3.7551990275318445,
+        -4.116034946260314,
+        -3.7889255086683704,
+        -2.9508075514534937,
+        -1.8241960905098296
+      ]
+    },
+    "reversal_ages": [
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "markers": {
+      "age": 55,
+      "rent": -1.842735062027728,
+      "buy": 5.6717877836526185
+    },
+    "mechanism": [
+      {
+        "balance": "buy",
+        "housing": "buy",
+        "delta_pp": 5.6717877836526185
+      },
+      {
+        "balance": "buy",
+        "housing": "rent",
+        "delta_pp": 2.5882083456445173
+      },
+      {
+        "balance": "rent",
+        "housing": "buy",
+        "delta_pp": 0.0820206659075069
+      },
+      {
+        "balance": "rent",
+        "housing": "rent",
+        "delta_pp": -1.842735062027728
+      }
+    ]
+  },
+  "essential_share": {
+    "shares_pct": [
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "baseline_pct": 70,
+    "marker_shares_pct": [
+      50,
+      70,
+      100
+    ],
+    "age": 55,
+    "mc": {
+      "rent": [
+        -2.9823617280681844,
+        -2.4869201398340692,
+        -1.8427350620277423,
+        -1.1880189382927284,
+        -0.5114570292451077,
+        -0.0008349976627073374
+      ],
+      "buy": [
+        6.01838171368324,
+        4.645971444671687,
+        5.67178778365264,
+        3.4974468981087696,
+        1.7377979295668382,
+        0.0
+      ]
+    },
+    "hist_49w": {
+      "rent": [
+        -9.815874738945098,
+        -8.65358971211316,
+        -7.262050667633488,
+        -4.66423230615375,
+        -0.521624874946454,
+        0.0
+      ],
+      "buy": [
+        6.3279949177041175,
+        5.931631436055312,
+        5.483659072940412,
+        2.9792125790987853,
+        0.9732377759680304,
+        0.0
+      ]
+    }
+  },
+  "metadata": {
+    "profiles": {
+      "CN": "Chinese profile",
+      "US": "U.S. profile"
+    },
+    "housing": {
+      "rent": "Rent throughout",
+      "buy": "Buy at age 35"
+    },
+    "lifecycle": "Original budget funded through age 79 (% of all paths), by retirement age.",
+    "bars": "U.S. and Chinese buyers retiring at 55. Counts in withdrawals.rules order.",
+    "essential": "Essential payments",
+    "full": "Original budget",
+    "sweep": "U.S. coverage gain by retirement age, 70% essential living-cost share.",
+    "mechanism": "U.S. age 55. Balance source crossed with recurring housing payment schedule.",
+    "essential_share": "U.S. age 55, essential living-cost share in percent.",
+    "marker_shares_pct": "Label these shares directly. Plot a dot at every share.",
+    "coverage_gain": "Mean budget coverage under 4% of balance minus Fixed, in percentage points.",
+    "mc": "2016–2025, 5000 paths, 40% stocks, two-year blocks, seed 42",
+    "hist_49w": "1928–2025, 49 overlapping 50-year U.S. windows"
+  },
+  "sources": {
+    "profiles": {
+      "CN": "experiments/results/cn_household_cross_market.json",
+      "US": "experiments/results/us_household_cross_market.json"
+    },
+    "filter": "markets[profile], block=2, scenario id=income_loss",
+    "lifecycle": "fixed_plans.experiments[].scenarios[].by_age[] (100 * count / paths)",
+    "bars": "retirement_policies, essential_living_share=0.7, routes[buy, 55].policies",
+    "rules": {
+      "fixed": "Fixed",
+      "percentage": "4% of balance",
+      "adaptive": "Switch"
+    },
+    "sweep_and_mechanism": {
+      "file": "experiments/results/mechanism_results_us.json",
+      "fields": [
+        "sweep",
+        "decomp_55"
+      ]
+    },
+    "essential_share": {
+      "file": "experiments/results/essential_share_results.json",
+      "fields": [
+        "share",
+        "buy_55",
+        "rent_55"
+      ]
+    }
+  }
+}

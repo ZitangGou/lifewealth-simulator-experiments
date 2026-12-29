@@ -1,0 +1,1667 @@
+{
+  "model": "gpt-6.2-sol",
+  "modelSettings": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 512
+  },
+  "promptSha256": "5edad492e16f06bc5ae1a0bbbd7c38920a159f71dc353f9a734ea37d56b9a5ab",
+  "casesSha256": "f9bbe3572f9a24354f8715ef85af22933ca9f532033d737850ea5fdea5da92e5",
+  "cases": [
+    {
+      "id": "A01",
+      "group": "明确年龄",
+      "input": "32岁支付进修学费8万元。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 80000,
+            "currency": "CNY",
+            "age": 32,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 32,
+          "amount": 70000
+        },
+        "required": 80000
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "32岁支付进修学费8万元",
+              "type": "expense",
+              "amount": 80000,
+              "currency": "CNY",
+              "age": 32,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 32,
+            "amount": 70000
+          },
+          "required": 80000
+        }
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"进修学费\",\"type\":\"expense\",\"amount\":80000,\"currency\":\"CNY\",\"age\":32,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "进修学费",
+              "type": "expense",
+              "amount": 80000,
+              "currency": "CNY",
+              "age": 32,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 32,
+            "amount": 70000
+          },
+          "required": 80000
+        }
+      }
+    },
+    {
+      "id": "A02",
+      "group": "明确年龄",
+      "input": "39岁收到一次性奖金25,000元。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "income",
+            "amount": 25000,
+            "currency": "CNY",
+            "age": 39,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": null,
+        "required": 0
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "39岁收到一次性奖金25000元",
+              "type": "income",
+              "amount": 25000,
+              "currency": "CNY",
+              "age": 39,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\n  \"events\": [\n    {\n      \"name\": \"一次性奖金\",\n      \"type\": \"income\",\n      \"amount\": 25000,\n      \"currency\": \"CNY\",\n      \"age\": 39,\n      \"frequency\": \"once\",\n      \"duration\": 1\n    }\n  ],\n  \"missing\": []\n}",
+        "draft": {
+          "events": [
+            {
+              "name": "一次性奖金",
+              "type": "income",
+              "amount": 25000,
+              "currency": "CNY",
+              "age": 39,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      }
+    },
+    {
+      "id": "A03",
+      "group": "明确年龄",
+      "input": "40岁起连续3年每年多花1.2万元做康复。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 12000,
+            "currency": "CNY",
+            "age": 40,
+            "frequency": "annual",
+            "duration": 3
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 40,
+          "amount": 2000
+        },
+        "required": 36000
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "40岁起连续3年每年多花1.2万元做康复",
+              "type": "expense",
+              "amount": 12000,
+              "currency": "CNY",
+              "age": 40,
+              "frequency": "annual",
+              "duration": 3
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 40,
+            "amount": 2000
+          },
+          "required": 36000
+        }
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\n  \"events\": [\n    {\n      \"name\": \"康复支出\",\n      \"type\": \"expense\",\n      \"amount\": 12000,\n      \"currency\": \"CNY\",\n      \"age\": 40,\n      \"frequency\": \"annual\",\n      \"duration\": 3\n    }\n  ],\n  \"missing\": []\n}",
+        "draft": {
+          "events": [
+            {
+              "name": "康复支出",
+              "type": "expense",
+              "amount": 12000,
+              "currency": "CNY",
+              "age": 40,
+              "frequency": "annual",
+              "duration": 3
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 40,
+            "amount": 2000
+          },
+          "required": 36000
+        }
+      }
+    },
+    {
+      "id": "A04",
+      "group": "明确年龄",
+      "input": "30岁一次性少花2万元。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "income",
+            "amount": 20000,
+            "currency": "CNY",
+            "age": 30,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": null,
+        "required": 0
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "30岁一次性少花2万元",
+              "type": "expense",
+              "amount": 20000,
+              "currency": "CNY",
+              "age": 30,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": false,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 1,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 30,
+            "amount": 10000
+          },
+          "required": 20000
+        }
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"一次性减少支出\",\"type\":\"income\",\"amount\":20000,\"currency\":\"CNY\",\"age\":30,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "一次性减少支出",
+              "type": "income",
+              "amount": 20000,
+              "currency": "CNY",
+              "age": 30,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      }
+    },
+    {
+      "id": "R01",
+      "group": "相对时间",
+      "input": "退休第三年支付10万元护理费。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 100000,
+            "currency": "CNY",
+            "age": 62,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 62,
+          "amount": 90000
+        },
+        "required": 100000
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "退休第三年支付10万元护理费",
+              "type": "expense",
+              "amount": 100000,
+              "currency": "CNY",
+              "age": 62,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 62,
+            "amount": 90000
+          },
+          "required": 100000
+        }
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"护理费\",\"type\":\"expense\",\"amount\":100000,\"currency\":\"CNY\",\"age\":62,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "护理费",
+              "type": "expense",
+              "amount": 100000,
+              "currency": "CNY",
+              "age": 62,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 62,
+            "amount": 90000
+          },
+          "required": 100000
+        }
+      }
+    },
+    {
+      "id": "R02",
+      "group": "相对时间",
+      "input": "明年开始每月多花三千元，持续半年。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 3000,
+            "currency": "CNY",
+            "age": 31,
+            "frequency": "monthly",
+            "duration": 6
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 31,
+          "amount": 8000
+        },
+        "required": 18000
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "明年开始每月多花三千元持续半年",
+              "type": "expense",
+              "amount": 3000,
+              "currency": "CNY",
+              "age": 31,
+              "frequency": "monthly",
+              "duration": 6
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 31,
+            "amount": 8000
+          },
+          "required": 18000
+        }
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\n  \"events\": [\n    {\n      \"name\": \"每月额外支出\",\n      \"type\": \"expense\",\n      \"amount\": 3000,\n      \"currency\": \"CNY\",\n      \"age\": 31,\n      \"frequency\": \"monthly\",\n      \"duration\": 6\n    }\n  ],\n  \"missing\": []\n}",
+        "draft": {
+          "events": [
+            {
+              "name": "每月额外支出",
+              "type": "expense",
+              "amount": 3000,
+              "currency": "CNY",
+              "age": 31,
+              "frequency": "monthly",
+              "duration": 6
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 31,
+            "amount": 8000
+          },
+          "required": 18000
+        }
+      }
+    },
+    {
+      "id": "R03",
+      "group": "相对时间",
+      "input": "两年后收到一次性安家补贴两万元。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "income",
+            "amount": 20000,
+            "currency": "CNY",
+            "age": 32,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": null,
+        "required": 0
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "两年后收到一次性安家补贴两万元",
+              "type": "income",
+              "amount": 20000,
+              "currency": "CNY",
+              "age": 32,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"安家补贴\",\"type\":\"income\",\"amount\":20000,\"currency\":\"CNY\",\"age\":32,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "安家补贴",
+              "type": "income",
+              "amount": 20000,
+              "currency": "CNY",
+              "age": 32,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": null,
+          "required": 0
+        }
+      }
+    },
+    {
+      "id": "R04",
+      "group": "相对时间",
+      "input": "退休满二周年时一次支付七万元。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 70000,
+            "currency": "CNY",
+            "age": 62,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 62,
+          "amount": 60000
+        },
+        "required": 70000
+      },
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "age"
+          ]
+        },
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 1
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\n  \"events\": [\n    {\n      \"name\": \"退休满两周年付款\",\n      \"type\": \"expense\",\n      \"amount\": 70000,\n      \"currency\": \"CNY\",\n      \"age\": 62,\n      \"frequency\": \"once\",\n      \"duration\": 1\n    }\n  ],\n  \"missing\": []\n}",
+        "draft": {
+          "events": [
+            {
+              "name": "退休满两周年付款",
+              "type": "expense",
+              "amount": 70000,
+              "currency": "CNY",
+              "age": 62,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 62,
+            "amount": 60000
+          },
+          "required": 70000
+        }
+      }
+    },
+    {
+      "id": "M01",
+      "group": "多笔事件",
+      "input": "33岁支付6万元进修费；36岁收到2万元报销。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 60000,
+            "currency": "CNY",
+            "age": 33,
+            "frequency": "once",
+            "duration": 1
+          },
+          {
+            "name": "",
+            "type": "income",
+            "amount": 20000,
+            "currency": "CNY",
+            "age": 36,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 33,
+          "amount": 50000
+        },
+        "required": 60000
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "33岁支付6万元进修费",
+              "type": "expense",
+              "amount": 60000,
+              "currency": "CNY",
+              "age": 33,
+              "frequency": "once",
+              "duration": 1
+            },
+            {
+              "name": "36岁收到2万元报销",
+              "type": "income",
+              "amount": 20000,
+              "currency": "CNY",
+              "age": 36,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 33,
+            "amount": 50000
+          },
+          "required": 60000
+        }
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\n  \"events\": [\n    {\n      \"name\": \"进修费\",\n      \"type\": \"expense\",\n      \"amount\": 60000,\n      \"currency\": \"CNY\",\n      \"age\": 33,\n      \"frequency\": \"once\",\n      \"duration\": 1\n    },\n    {\n      \"name\": \"报销款\",\n      \"type\": \"income\",\n      \"amount\": 20000,\n      \"currency\": \"CNY\",\n      \"age\": 36,\n      \"frequency\": \"once\",\n      \"duration\": 1\n    }\n  ],\n  \"missing\": []\n}",
+        "draft": {
+          "events": [
+            {
+              "name": "进修费",
+              "type": "expense",
+              "amount": 60000,
+              "currency": "CNY",
+              "age": 33,
+              "frequency": "once",
+              "duration": 1
+            },
+            {
+              "name": "报销款",
+              "type": "income",
+              "amount": 20000,
+              "currency": "CNY",
+              "age": 36,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 33,
+            "amount": 50000
+          },
+          "required": 60000
+        }
+      }
+    },
+    {
+      "id": "M02",
+      "group": "多笔事件",
+      "input": "31岁起连续18个月每月多花1500元，同时31岁一次性收到1万元补贴。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 1500,
+            "currency": "CNY",
+            "age": 31,
+            "frequency": "monthly",
+            "duration": 18
+          },
+          {
+            "name": "",
+            "type": "income",
+            "amount": 10000,
+            "currency": "CNY",
+            "age": 31,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 32,
+          "amount": 7000
+        },
+        "required": 17000
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "31岁起连续18个月每月多花1500元",
+              "type": "expense",
+              "amount": 1500,
+              "currency": "CNY",
+              "age": 31,
+              "frequency": "monthly",
+              "duration": 18
+            },
+            {
+              "name": "31岁一次性收到1万元补贴",
+              "type": "income",
+              "amount": 10000,
+              "currency": "CNY",
+              "age": 31,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 32,
+            "amount": 7000
+          },
+          "required": 17000
+        }
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[{\"name\":\"每月额外支出\",\"type\":\"expense\",\"amount\":1500,\"currency\":\"CNY\",\"age\":31,\"frequency\":\"monthly\",\"duration\":18},{\"name\":\"一次性补贴\",\"type\":\"income\",\"amount\":10000,\"currency\":\"CNY\",\"age\":31,\"frequency\":\"once\",\"duration\":1}],\"missing\":[]}",
+        "draft": {
+          "events": [
+            {
+              "name": "每月额外支出",
+              "type": "expense",
+              "amount": 1500,
+              "currency": "CNY",
+              "age": 31,
+              "frequency": "monthly",
+              "duration": 18
+            },
+            {
+              "name": "一次性补贴",
+              "type": "income",
+              "amount": 10000,
+              "currency": "CNY",
+              "age": 31,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 32,
+            "amount": 7000
+          },
+          "required": 17000
+        }
+      }
+    },
+    {
+      "id": "M03",
+      "group": "多笔事件",
+      "input": "37岁同一年先支付培训费2万元再收到报销5千元。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 20000,
+            "currency": "CNY",
+            "age": 37,
+            "frequency": "once",
+            "duration": 1
+          },
+          {
+            "name": "",
+            "type": "income",
+            "amount": 5000,
+            "currency": "CNY",
+            "age": 37,
+            "frequency": "once",
+            "duration": 1
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 37,
+          "amount": 5000
+        },
+        "required": 15000
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "37岁同一年先支付培训费2万元再收到报销5千元",
+              "type": "expense",
+              "amount": 20000,
+              "currency": "CNY",
+              "age": 37,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": false,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 1
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 37,
+            "amount": 10000
+          },
+          "required": 20000
+        }
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\n  \"events\": [\n    {\n      \"name\": \"培训费\",\n      \"type\": \"expense\",\n      \"amount\": 20000,\n      \"currency\": \"CNY\",\n      \"age\": 37,\n      \"frequency\": \"once\",\n      \"duration\": 1\n    },\n    {\n      \"name\": \"培训费报销\",\n      \"type\": \"income\",\n      \"amount\": 5000,\n      \"currency\": \"CNY\",\n      \"age\": 37,\n      \"frequency\": \"once\",\n      \"duration\": 1\n    }\n  ],\n  \"missing\": []\n}",
+        "draft": {
+          "events": [
+            {
+              "name": "培训费",
+              "type": "expense",
+              "amount": 20000,
+              "currency": "CNY",
+              "age": 37,
+              "frequency": "once",
+              "duration": 1
+            },
+            {
+              "name": "培训费报销",
+              "type": "income",
+              "amount": 5000,
+              "currency": "CNY",
+              "age": 37,
+              "frequency": "once",
+              "duration": 1
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 37,
+            "amount": 5000
+          },
+          "required": 15000
+        }
+      }
+    },
+    {
+      "id": "M04",
+      "group": "多笔事件",
+      "input": "退休第一年少赚3万元；退休第二年起连续2年每年收到1万元补贴。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [
+          {
+            "name": "",
+            "type": "expense",
+            "amount": 30000,
+            "currency": "CNY",
+            "age": 60,
+            "frequency": "once",
+            "duration": 1
+          },
+          {
+            "name": "",
+            "type": "income",
+            "amount": 10000,
+            "currency": "CNY",
+            "age": 61,
+            "frequency": "annual",
+            "duration": 2
+          }
+        ],
+        "missing": []
+      },
+      "ledger": {
+        "firstGap": {
+          "age": 60,
+          "amount": 20000
+        },
+        "required": 30000
+      },
+      "rule": {
+        "draft": {
+          "events": [
+            {
+              "name": "退休第一年少赚3万元",
+              "type": "expense",
+              "amount": 30000,
+              "currency": "CNY",
+              "age": 60,
+              "frequency": "once",
+              "duration": 1
+            },
+            {
+              "name": "退休第二年起连续2年每年收到1万元补贴",
+              "type": "income",
+              "amount": 10000,
+              "currency": "CNY",
+              "age": 61,
+              "frequency": "annual",
+              "duration": 2
+            }
+          ],
+          "missing": []
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 60,
+            "amount": 20000
+          },
+          "required": 30000
+        }
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\n  \"events\": [\n    {\n      \"name\": \"退休收入减少\",\n      \"type\": \"expense\",\n      \"amount\": 30000,\n      \"currency\": \"CNY\",\n      \"age\": 60,\n      \"frequency\": \"once\",\n      \"duration\": 1\n    },\n    {\n      \"name\": \"退休补贴\",\n      \"type\": \"income\",\n      \"amount\": 10000,\n      \"currency\": \"CNY\",\n      \"age\": 61,\n      \"frequency\": \"annual\",\n      \"duration\": 2\n    }\n  ],\n  \"missing\": []\n}",
+        "draft": {
+          "events": [
+            {
+              "name": "退休收入减少",
+              "type": "expense",
+              "amount": 30000,
+              "currency": "CNY",
+              "age": 60,
+              "frequency": "once",
+              "duration": 1
+            },
+            {
+              "name": "退休补贴",
+              "type": "income",
+              "amount": 10000,
+              "currency": "CNY",
+              "age": 61,
+              "frequency": "annual",
+              "duration": 2
+            }
+          ],
+          "missing": []
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": {
+          "firstGap": {
+            "age": 60,
+            "amount": 20000
+          },
+          "required": 30000
+        }
+      }
+    },
+    {
+      "id": "Q01",
+      "group": "需要追问",
+      "input": "38岁要支付学费，金额还没定。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [],
+        "missing": [
+          "amount"
+        ]
+      },
+      "ledger": null,
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "amount",
+            "direction",
+            "age"
+          ]
+        },
+        "score": {
+          "exact": false,
+          "missingExact": false,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\"events\":[],\"missing\":[\"amount\"]}",
+        "draft": {
+          "events": [],
+          "missing": [
+            "amount"
+          ]
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      }
+    },
+    {
+      "id": "Q02",
+      "group": "需要追问",
+      "input": "一次性增加医疗支出2万元。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [],
+        "missing": [
+          "age"
+        ]
+      },
+      "ledger": null,
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "age"
+          ]
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\n  \"events\": [],\n  \"missing\": [\"age\"]\n}",
+        "draft": {
+          "events": [],
+          "missing": [
+            "age"
+          ]
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      }
+    },
+    {
+      "id": "Q03",
+      "group": "需要追问",
+      "input": "退休第三年支付10万元。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": null
+      },
+      "expected": {
+        "events": [],
+        "missing": [
+          "retirementAge"
+        ]
+      },
+      "ledger": null,
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "retirementAge"
+          ]
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\n  \"events\": [],\n  \"missing\": [\"retirementAge\"]\n}",
+        "draft": {
+          "events": [],
+          "missing": [
+            "retirementAge"
+          ]
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      }
+    },
+    {
+      "id": "Q04",
+      "group": "需要追问",
+      "input": "从明年起每月增加1200元通勤支出，持续多久还没定。",
+      "context": {
+        "currency": "CNY",
+        "currentAge": 30,
+        "endAge": 79,
+        "retirementAge": 60
+      },
+      "expected": {
+        "events": [],
+        "missing": [
+          "duration"
+        ]
+      },
+      "ledger": null,
+      "rule": {
+        "draft": {
+          "events": [],
+          "missing": [
+            "duration"
+          ]
+        },
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      },
+      "llm": {
+        "model": "gpt-6.2-sol",
+        "systemFingerprint": null,
+        "raw": "{\n  \"events\": [],\n  \"missing\": [\"duration\"]\n}",
+        "draft": {
+          "events": [],
+          "missing": [
+            "duration"
+          ]
+        },
+        "error": null,
+        "score": {
+          "exact": true,
+          "missingExact": true,
+          "fieldErrors": {
+            "type": 0,
+            "amount": 0,
+            "currency": 0,
+            "age": 0,
+            "frequency": 0,
+            "duration": 0
+          },
+          "eventCountError": 0
+        },
+        "ledger": null
+      }
+    }
+  ],
+  "summary": {
+    "rule": {
+      "exact": 12,
+      "correctClarifications": 3,
+      "falseClarifications": 1,
+      "invalid": 0,
+      "unmatchedEvents": 2,
+      "fieldErrors": {
+        "type": 1,
+        "amount": 0,
+        "currency": 0,
+        "age": 0,
+        "frequency": 0,
+        "duration": 0
+      }
+    },
+    "llm": {
+      "exact": 16,
+      "correctClarifications": 4,
+      "falseClarifications": 0,
+      "invalid": 0,
+      "unmatchedEvents": 0,
+      "fieldErrors": {
+        "type": 0,
+        "amount": 0,
+        "currency": 0,
+        "age": 0,
+        "frequency": 0,
+        "duration": 0
+      }
+    }
+  }
+}

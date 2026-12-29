@@ -1,0 +1,57 @@
+{
+  "windows": 69,
+  "years": 30,
+  "capital": {
+    "constant": [
+      755711.1727910396,
+      848944.4678095338,
+      807106.6396230656
+    ],
+    "chronological": [
+      957146.8761305837,
+      1050107.6379652184,
+      1027742.1011063269
+    ],
+    "reversed": [
+      990226.4328134203,
+      1086470.681447518,
+      1063416.4060070068
+    ],
+    "block_5": [
+      944648.1803000419,
+      1046007.3437236239,
+      1013268.1421600317
+    ],
+    "block_1": [
+      975235.8926330749,
+      1074079.9538031677,
+      1049772.6019929808
+    ]
+  },
+  "withdrawals": [
+    {
+      "rule": "fixed",
+      "touched_zero": 4,
+      "met_budget_every_year": 65,
+      "mean_capped_coverage": 0.9944166542527403,
+      "mean_payment": 39776.66617010961,
+      "mean_absolute_annual_change": 79.960019990005
+    },
+    {
+      "rule": "percentage",
+      "touched_zero": 0,
+      "met_budget_every_year": 10,
+      "mean_capped_coverage": 0.9194988734150581,
+      "mean_payment": 50148.32069020458,
+      "mean_absolute_annual_change": 4428.445133029333
+    },
+    {
+      "rule": "adaptive",
+      "touched_zero": 0,
+      "met_budget_every_year": 9,
+      "mean_capped_coverage": 0.8901618059504055,
+      "mean_payment": 51804.49679451276,
+      "mean_absolute_annual_change": 5565.283495824256
+    }
+  ]
+}
